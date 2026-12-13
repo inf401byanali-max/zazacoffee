@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZaZa Gelato & Cafe - تواصل معنا</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">ZaZa Gelato & Cafe</div>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="about.html">من نحن</a>
+      <a href="contact.html">تواصل معنا</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1>تواصل معنا</h1>
+      <p><strong>العنوان:</strong> بابل - الحلة - شارع 40</p>
+      <p><strong>إنستغرام:</strong> @zazagelato.iraq</p>
+
+      <form id="contactForm">
+        <label for="name">الاسم الكامل:</label>
+        <input type="text" id="name" required>
+
+        <label for="email">البريد الإلكتروني:</label>
+        <input type="email" id="email" required>
+
+        <label for="subject">الموضوع:</label>
+        <input type="text" id="subject" required>
+
+        <label for="message">الرسالة:</label>
+        <textarea id="message" rows="4" required></textarea>
+
+        <button type="submit" class="btn">إرسال الرسالة</button>
+      </form>
+      <p id="msgResult"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>جميع الحقوق محفوظة &copy; 2026 ZaZa Gelato & Cafe - الحلة</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
